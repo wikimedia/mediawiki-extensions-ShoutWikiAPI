@@ -155,7 +155,7 @@ class ShoutWikiListApi extends ApiQueryBase {
 				$data[$wid] = [
 					'id' => $wid,
 					'lang' => ShoutWiki::getLanguageCode( $wid ),
-					'url' => 'http://' . ShoutWiki::getFullSubdomain( $wid ) . '.shoutwiki.com/',
+					'url' => 'https://' . ShoutWiki::getFullSubdomain( $wid ) . '.shoutwiki.com/',
 					'sitename' => ShoutWiki::getSitename( $wid ),
 					'description' => ShoutWiki::getDescription( $wid ),
 					'category' => ShoutWiki::getCategory( $wid ),
